@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PEC055 Rotary Encoder") (type "KiCad") (uri "${KIPRJMOD}/PEC055 Rotary Encoder.pretty") (options "") (descr ""))
+)
